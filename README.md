@@ -2,7 +2,7 @@
 
 An interactive **Tableau** dashboard analysing automobile sales by product line, month, country and customer.
 
-![Automobile Sales Dashboard](dashboard.png)
+![Automobile Sales Dashboard](Automobile%20Sales%20Dashboard.png)
 
 ## 📌 Headline numbers
 
